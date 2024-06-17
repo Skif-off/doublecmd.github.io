@@ -487,8 +487,8 @@
         </ul>
         <p>Example:</p>
         <p>Let's invert date <code>21.01.2018</code> &gt; <code>2018.01.21</code>:<br>
-            search for: <code>(\d{2})\.(\d{2})\.(\d{4})</code><br>
-            replace with: <code>$3.$2.$1</code></p>
+          &nbsp;&nbsp;search for: <code>(\d{2})\.(\d{2})\.(\d{4})</code><br>
+          &nbsp;&nbsp;replace with: <code>$3.$2.$1</code></p>
         <p class="navback"><a href="#topofpage">(back to top)</a></p>
       </div>
 
@@ -528,9 +528,9 @@
       <div>
         <h2><a name="look">6. Assertions (lookahead and lookbehind assertions)</a></h2>
         <p>Positive lookahead assertion: <code>foo(?=bar)</code> matches <code>foo</code> only before <code>bar</code>, and <code>bar</code> is excluded from the match.</p>
-        <p>Negative lookahead assertion: <code>foo(?!bar)</code> matches <code>foo</code> only if it’s not followed by <code>bar</code>.</p>
+        <p>Negative lookahead assertion: <code>foo(?!bar)</code> matches <code>foo</code> only if it's not followed by <code>bar</code>.</p>
         <p>Positive lookbehind assertion: <code>(?&lt;=foo)bar</code> matches <code>bar</code> only after <code>foo</code>, and <code>foo</code> is excluded from the match.</p>
-        <p>Negative lookbehind assertion: <code>(?&lt;!foo)bar</code> matches <code>bar</code> only if it’s not prefixed with <code>foo</code>.</p>
+        <p>Negative lookbehind assertion: <code>(?&lt;!foo)bar</code> matches <code>bar</code> only if it's not prefixed with <code>foo</code>.</p>
         <p>Limitations:</p>
         <ul>
           <li><p>Variable length lookbehind are not allowed to contain capture groups.</p></li>
