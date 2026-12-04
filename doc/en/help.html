@@ -135,7 +135,7 @@
 
         <p><span class="bold">Create Shortcut</span> (Windows only)&nbsp;&ndash; Double Commander creates a shortcut (Microsoft Windows .lnk file) to the file under the cursor and places it in the folder opened in the opposite panel.</p>
 
-        <p><span class="bold">Change Attributes...</span> (internal command <tt>cm_SetFileProperties</tt>)&nbsp;&ndash; allows to change timestamps and attributes (Windows) or file permissions (Linux and other Unix-like systems), including subfolders or not.</p>
+        <p><span class="bold">Change Attributes...</span> (internal command <tt>cm_SetFileProperties</tt>)&nbsp;&ndash; allows to change timestamps and attributes (Windows) or file permissions (Linux and other Unix-like systems), including subfolders or not. This tool also allows to load attributes from the file under the cursor in the active or inactive panel.<span class="versionref"><sup>(Alpha version)</sup></span></p>
 
         <p><a name="cm_FileProperties"><span class="bold">Show file properties...</span></a> (internal command <tt>cm_FileProperties</tt>) will show the default "Properties" dialog (Windows) or Double Commander own dialog (Linux and other Unix-like systems) like this:</p>
         <p class="figure">
@@ -639,6 +639,8 @@
         <h2><a name="iface_console">2.11. Terminal window</a></h2>
         <p class="figure"><img class="largeimage" title="Terminal window" alt="Terminal window" src="images/imgDC/pic13.png" width="684" height="140"></p>
         <p>Shows output of console commands.</p>
+        <p>Several usage modes are available (single shared terminal, terminal per panel or terminal per tab); you can choose the appropriate mode in the <a href="configuration.html#ConfigLayout">Layout</a> settings section.<span class="versionref"><sup>(Alpha version)</sup></span></p>
+        <p>When using one of the last two modes, you can also control synchronization using the buttons on the right: the current directory in the terminal can follow the current directory in the file panel, or vice versa; also disable the synchronous directory switching can be disabled.<span class="versionref"><sup>(Alpha version)</sup></span></p>
         <p class="navback"><a href="#topofpage">(back to top)</a></p>
       </div>
 
