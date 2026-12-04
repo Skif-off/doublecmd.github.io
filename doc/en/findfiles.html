@@ -316,7 +316,13 @@
           <li><p><span class="italic">Go to file</span>&nbsp;&ndash; closes search window, opens the directory of the selected file in the active file panel and places the cursor on this file (<kbd>Enter</kbd> or double click).<br>
             To keep the search window open, we can use the <kbd>Space</kbd> key or <a href="configuration.html#ConfigHotKeys">assign any other hotkey</a> for the <tt>cm_GotoFile</tt> command and add <code>close=0</code> in the parameters.</p></li>
           <li><p><span class="italic">Feed to listbox</span>&nbsp;&ndash; transfers a list of the found files in the active file panel.</p></li>
-          <li><p><span class="italic">Add to Stash</span><span class="versionref"><sup>(Alpha version)</sup></span>&nbsp;&ndash; adds a list of the found files to <a href="help.html#cm_OpenVirtualFileSystemList">Stash</a>.</p></li>
+          <li><p><span class="italic">Add to Stash</span><span class="versionref"><sup>(Alpha version)</sup></span>&nbsp;&ndash; adds a list of the found files to <a href="help.html#cm_OpenVirtualFileSystemList">Stash</a>. Double Commander will offer to close the search window and open the Stash. Alternatively, we can <a href="configuration.html#ConfigHotKeys">assign a hotkey</a> (or several hotkeys) to the <tt>cm_AddToStash</tt> command and add a parameter:</p>
+            <ul>
+              <li><code>postAction=confirm</code>&nbsp;&ndash; show the confirmation dialog, offering the choice to either open the Stash or stay in the search window (default behavior);</li>
+              <li><code>postAction=openstashwithoutconfirm</code>&nbsp;&ndash; open the Stash directly without confirmation;</li>
+              <li><code>postAction=no</code>&nbsp;&ndash; stay in the search window without confirmation.</li>
+            </ul>
+          </li>
         </ul>
         <p>The context menu is also available:</p>
         <ul>
